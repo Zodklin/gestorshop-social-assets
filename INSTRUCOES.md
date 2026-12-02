@@ -43,6 +43,11 @@ publicar nada**. Na dúvida, não publique — post faltando é melhor que post 
 
 ## Identidade visual
 
+**Formatos:** feed (estático e carrossel) em **1080×1350 (4:5)**; story e reel em **1080×1920 (9:16)**.
+Story **nunca** reaproveita o PNG 4:5 do feed: a API aceita, mas no celular o Instagram dá zoom e
+corta as laterais (aconteceu em todos os stories até 02/12/2026). Faça uma arte própria em 9:16,
+com o logo abaixo de ~200 px do topo e nada importante nos ~250 px de baixo (barra de mensagem).
+
 Cores (somente estas): azul `#0024F8` · verde `#23C04F` · lima `#D9FF00` · laranja `#FF8A00`.
 Logos em `assets/` — `logo-h-mono-branco.png` (sobre fundo escuro/azul), `logo-h-mono-azul.png`
 (sobre lima/claro), `logo-h-fundo-escuro.png` (sobre azul), `logo-h-fundo-claro.png` (sobre
