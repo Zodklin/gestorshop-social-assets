@@ -114,7 +114,7 @@ de publicação.
 
 ## Recursos do Gestor Shop (para pontes e listas ✅)
 
-Emissor de NF-e automático (já pronto para IBS/CBS da reforma) · calculadora de viabilidade
+Emissor de NF-e automático (DANFE no leiaute da Reforma; campos IBS/CBS no XML ainda não) · calculadora de viabilidade
 (cola a URL do anúncio e vê lucro por canal) · estoque unificado multicanal · etiquetas em lote
 com impressão direta na térmica · expedição com bipagem na conferência · Iara (IA que cadastra
 produto por foto, responde perguntas do ML e executa tarefas em lote) · Minha Loja (loja própria
